@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Streamlit
+.streamlit/
+
+# Uploaded lecture files
+data/uploads/*
+
+# Generated transcripts
+data/transcripts/*
+
+# FAISS/vector database files
+data/vector_store/*
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

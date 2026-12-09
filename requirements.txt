@@ -1,0 +1,10 @@
+streamlit
+python-dotenv
+pymongo
+mutagen
+faster-whisper
+google-genai
+
+.\venv\Scripts\Activate.ps1
+
+streamlit cache clear(after using this itscame)
